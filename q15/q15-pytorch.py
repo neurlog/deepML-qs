@@ -8,7 +8,7 @@ def linear_regression_gradient_descent(X: np.ndarray, y: np.ndarray, alpha: floa
     theta = torch.zeros((n, 1), dtype=torch.float32, requires_grad=True)
 
     for _ in range(iterations):
-        loss = ((X @ theta - y) ** 2).sum() / (2 * m) # Formula for MSE
+        loss = ((X @ theta - y) ** 2).sum() / (2 * m) # Formula for MSE   # Forward pass is hidden within this loss function
         loss.backward()                                                   # Backpropagation calculating the gradients (replaces gradient calcualtions in numpy approach)
 
         with torch.no_grad():                                             # Stop recording operations, needed because the update step isn't apart of the compuation
