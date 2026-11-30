@@ -4,4 +4,4 @@
 
 # DeepML Questions
 
-A GitHub repository for [DeepML](https://www.deep-ml.com) questions that I want to store for future reference and revision.
+A GitHub repository for [DeepML](https://www.deep-ml.com) questions that I want to document for future reference and revision.
